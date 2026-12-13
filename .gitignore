@@ -4,10 +4,4 @@ __pycache__/
 .ipynb_checkpoints/
 artifacts/
 *.zip
-Report.pdf
 foundit/
-Code/UI/
-Web/fake-news-hf/
-Web/deploy.py
-Web/fake-news-web/README.md
-Web/fake-news-web/.gitattributes

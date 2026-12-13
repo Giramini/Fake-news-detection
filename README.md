@@ -10,7 +10,7 @@ Team "Truth Seekers" (HCMUS, NLP course): Quach Vu Luan, Tran Minh Tri, Dinh Vo 
 
 Dinh Vo Cong Danh: https://github.com/AlanTurning2005
 
-Quach Vu Luan: 
+Quach Vu Luan: https://github.com/guowulun
 
 Notebook with these results (Kaggle): https://www.kaggle.com/code/congdanhmaybedepzai/detect-fake-news-by-lstm-bert
 
