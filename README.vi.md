@@ -11,11 +11,11 @@ English: [README.md](README.md)
 
 ## Nhóm
 
-Nhóm "Truth Seekers" (ĐH Khoa học Tự nhiên, môn NLP): Quách Vũ Luân, Trần Minh Trí, Đinh Võ Công Danh. Toàn bộ mã nguồn, notebook và đóng góp của từng thành viên nằm trong repo của nhóm:
+Nhóm "Truth Seekers" (ĐH Khoa học Tự nhiên, môn NLP): Quách Vũ Luân, Trần Minh Trí, Đinh Võ Công Danh. Notebook nằm trong `Code/` và ứng dụng web nằm trong `Web/fake-news-web/` của repo này. GitHub của các thành viên:
 
-Đinh Võ Công Danh: https://github.com/AlanTurning2005
-
-Quách Vũ Luân: https://github.com/guowulun
+- Trần Minh Trí: https://github.com/Giramini
+- Đinh Võ Công Danh: https://github.com/AlanTurning2005
+- Quách Vũ Luân: https://github.com/guowulun
 
 Notebook cho các kết quả này (Kaggle): https://www.kaggle.com/code/congdanhmaybedepzai/detect-fake-news-by-lstm-bert
 
@@ -68,7 +68,12 @@ Số liệu liên miền lấy từ kết quả trong notebook. Báo cáo ghi ac
 
 ## Web demo
 
-Ứng dụng Gradio chạy ba mô hình đã huấn luyện (BiLSTM, BiLSTM + attention, BERT). Mã nguồn nằm trong repo của nhóm (TODO-link). Bản demo trên Hugging Face Spaces hiện đã ngừng hoạt động, nên hãy chạy trên máy. Trên Windows (PowerShell), tại thư mục của ứng dụng:
+Ứng dụng Gradio chạy ba mô hình đã huấn luyện (BiLSTM, BiLSTM + attention, BERT)
+
+- Demo trực tuyến: https://huggingface.co/spaces/Giramini/Fake-news-detector (Space có thể tự "ngủ" khi lâu không dùng; mở link và chờ nó khởi động lại)
+- Mã nguồn: thư mục [`Web/fake-news-web`](Web/fake-news-web) trong repo này
+
+Để chạy trên máy (Windows, PowerShell), tại thư mục của ứng dụng:
 
 ```powershell
 python -m venv .venv
@@ -77,7 +82,12 @@ pip install -r requirements.txt
 python app.py
 ```
 
-Sau đó mở http://localhost:7860. Ứng dụng cần trọng số đã huấn luyện trong thư mục `artifacts/` cạnh `app.py` (`vocab.pkl`, `bilstm_best_model.pt`, `bilstm_attention_best_model.pt`, `saved_fake_news_bert/`). Các file này được tạo bởi `export_artifacts.py` ở cuối notebook huấn luyện
+Sau đó mở http://localhost:7860. Ứng dụng cần trọng số đã huấn luyện trong thư mục `artifacts/` cạnh `app.py` (`vocab.pkl`, `bilstm_best_model.pt`, `bilstm_attention_best_model.pt`, `saved_fake_news_bert/`). Các file này được tạo bởi `export_artifacts.py` ở cuối notebook huấn luyện, hoặc bạn có thể tải từ Space (chạy trong thư mục `Web/fake-news-web`):
+
+```powershell
+pip install huggingface_hub
+python -c "from huggingface_hub import snapshot_download; snapshot_download(repo_id='Giramini/Fake-news-detector', repo_type='space', allow_patterns=['artifacts/*'], local_dir='.')"
+```
 
 ## Cách chạy notebook
 

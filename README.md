@@ -11,11 +11,11 @@ Course project (Natural Language Processing, HCMUS) by team "Truth Seekers". Bin
 
 ## Team
 
-Team "Truth Seekers" (HCMUS, NLP course): Quach Vu Luan, Tran Minh Tri, Dinh Vo Cong Danh. The full code, notebooks and individual contributions are in the team repository: 
+Team "Truth Seekers" (HCMUS, NLP course): Quach Vu Luan, Tran Minh Tri, Dinh Vo Cong Danh. The notebook is in `Code/` and the web app is in `Web/fake-news-web/` of this repository. Team members on GitHub:
 
-Dinh Vo Cong Danh: https://github.com/AlanTurning2005
-
-Quach Vu Luan: https://github.com/guowulun
+- Tran Minh Tri: https://github.com/Giramini
+- Dinh Vo Cong Danh: https://github.com/AlanTurning2005
+- Quach Vu Luan: https://github.com/guowulun
 
 Notebook with these results (Kaggle): https://www.kaggle.com/code/congdanhmaybedepzai/detect-fake-news-by-lstm-bert
 
@@ -68,7 +68,12 @@ The cross-domain figures come from the notebook outputs. The report gives roughl
 
 ## Web demo
 
-A Gradio app serves the three trained models (BiLSTM, BiLSTM + attention, BERT). The code is in the team repository (TODO-link). The hosted demo on Hugging Face Spaces is currently offline, so run it locally. On Windows (PowerShell), from the app folder:
+A Gradio app serves the three trained models (BiLSTM, BiLSTM + attention, BERT)
+
+- Live demo: https://huggingface.co/spaces/Giramini/Fake-news-detector (the Space may go to sleep when idle; open the link and wait for it to restart)
+- Code: [`Web/fake-news-web`](Web/fake-news-web) in this repository
+
+To run it locally on Windows (PowerShell), from the app folder:
 
 ```powershell
 python -m venv .venv
@@ -77,7 +82,12 @@ pip install -r requirements.txt
 python app.py
 ```
 
-Then open http://localhost:7860. The app expects the trained weights in an `artifacts/` folder next to `app.py` (`vocab.pkl`, `bilstm_best_model.pt`, `bilstm_attention_best_model.pt`, `saved_fake_news_bert/`). They are produced by `export_artifacts.py` at the end of the training notebook
+Then open http://localhost:7860. The app expects the trained weights in an `artifacts/` folder next to `app.py` (`vocab.pkl`, `bilstm_best_model.pt`, `bilstm_attention_best_model.pt`, `saved_fake_news_bert/`). They are produced by `export_artifacts.py` at the end of the training notebook, or you can download them from the Space (run in `Web/fake-news-web`):
+
+```powershell
+pip install huggingface_hub
+python -c "from huggingface_hub import snapshot_download; snapshot_download(repo_id='Giramini/Fake-news-detector', repo_type='space', allow_patterns=['artifacts/*'], local_dir='.')"
+```
 
 ## How to run the notebook
 
