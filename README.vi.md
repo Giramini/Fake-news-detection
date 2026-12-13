@@ -1,5 +1,10 @@
 # Phát hiện tin giả từ tiêu đề: BiLSTM so với BERT
 
+![Python](https://img.shields.io/badge/Python-3.9+-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-2.x-EE4C2C?logo=pytorch&logoColor=white)
+![Transformers](https://img.shields.io/badge/🤗%20Transformers-4.x-FFD21E)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1.x-F7931E?logo=scikitlearn&logoColor=white)
+
 English: [README.md](README.md)
 
 Đồ án cuối kỳ môn Xử lý ngôn ngữ tự nhiên (ĐH Khoa học Tự nhiên, ĐHQG-HCM) của nhóm "Truth Seekers". Bài toán phân loại nhị phân tiêu đề báo là tin thật hoặc tin giả, so sánh BiLSTM, BiLSTM kèm attention và BERT được fine-tune, đồng thời kiểm tra từng mô hình trên một tập dữ liệu chưa từng thấy. Mục tiêu chính của đề tài là hiểu cách BERT hoạt động và so sánh nó với các mô hình hồi quy

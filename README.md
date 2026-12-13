@@ -1,5 +1,10 @@
 # Fake News Detection from Headlines: BiLSTM vs BERT
 
+![Python](https://img.shields.io/badge/Python-3.9+-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-2.x-EE4C2C?logo=pytorch&logoColor=white)
+![Transformers](https://img.shields.io/badge/🤗%20Transformers-4.x-FFD21E)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1.x-F7931E?logo=scikitlearn&logoColor=white)
+
 Tiếng Việt: [README.vi.md](README.vi.md)
 
 Course project (Natural Language Processing, HCMUS) by team "Truth Seekers". Binary classification of news headlines as real or fake, comparing a BiLSTM, a BiLSTM with attention, and a fine-tuned BERT, and testing each one on a dataset it has never seen. The main goal of the project was to understand how BERT works and how it compares with recurrent models
